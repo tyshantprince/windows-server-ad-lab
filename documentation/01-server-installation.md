@@ -1,7 +1,11 @@
-01 — Windows Server Installation
-Objective
-Deploy Windows Server 2025 in a virtualized environment as the foundation for an enterprise Active Directory home lab.
-Environment
+# 01 — Windows Server Installation
+
+#### Objective
+
+ ### Deploy Windows Server 2025 in a virtualized environment as the foundation for an enterprise Active Directory home lab.
+
+##### Environment
+
 Component	Configuration
 Host OS	Windows 11 Home
 Host processor	AMD
@@ -14,8 +18,7 @@ Server hostname	DC01
 VM memory	4 GB
 Virtual CPUs	2
 Virtual disk	70 GB, dynamically allocated
-VM resource allocations and hostname reflect the lab configuration used in the walkthrough; verify them against the running VM before publishing.
-Implementation
+VM resource allocations and hostname reflect the lab configuration used in the walkthrough.
 1. Prepare the host
 - Verified that hardware virtualization was enabled in Windows Task Manager.
 - Installed Oracle VirtualBox.

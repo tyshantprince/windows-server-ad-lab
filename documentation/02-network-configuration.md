@@ -1,5 +1,7 @@
-02 — Virtual Network Configuration
-Objective
+# 02 — Virtual Network Configuration
+
+#### Objective
+
 Configure a dedicated virtual network and static IPv4 addressing to support a Windows Server domain controller and future domain-joined workstations.
 Initial Network Configuration
 The server initially used VirtualBox's standard NAT mode. The following IPv4 settings were observed using Get-NetIPConfiguration:
